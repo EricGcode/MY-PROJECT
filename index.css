@@ -1,0 +1,297 @@
+*{
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+    
+}
+
+
+
+ .hero{
+    background-image: url(Assets/img/project\ photo.avif);
+     width: 100%;
+     height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom left;
+    text-align: center;
+    color: #fff;
+
+   
+} 
+
+.hero-image{
+    height: 100%;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.548);
+
+    display: grid;
+    place-content: center;
+}
+
+.about{
+    text-align: center;
+    height: 40vh;
+    padding: 20px;
+    display: grid;
+    place-content: center;
+    gap: 5px;
+
+}
+
+.about h1{
+    font-family: dosis,arial, tahoma, verdana;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 33px;
+
+}
+
+.about p{
+    font-family: helvetica, arial, verdana;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 22px;
+}
+
+.line{
+    width: 80px;
+    border: 2px solid;
+    color: rgb(26, 188,156);
+    margin: 0 auto;
+    margin-bottom: 20px;
+    
+
+}
+
+
+ul{
+    display: inline-block;
+    
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+::marker{
+    color: skyblue;
+    font-size: larger;
+}
+
+.hero h1{
+    color: rgb(225, 225,225);
+    font-size: 84px;
+    line-height: 92px;
+    font-weight: 500;
+    font-family: dosis, arial, tahoma, verdana;
+}
+ .hi{
+    color: rgb(23, 188, 156);
+    font-size: 23px;
+    line-height: 25px;
+    font-weight: 600;
+    font-family: helvetica;
+    display: block;
+    
+} 
+
+span{
+    color: rgb(26, 188,156);
+    
+}
+
+.skill-section{
+    background-image: url(Assets/img/skills\ photo.avif);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: 300%;
+    background-position: center;
+    text-align: center;
+    color: white;
+
+}
+
+.skill-section-image{
+    height: 100%;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.548);
+}
+
+.skill-section h1{
+    color: rgb(225, 225,225);
+    font-family: dosis, arial, tahoma, verdana;
+    font-size: 30px;
+    line-height: 33px;
+    font-weight: 500;
+    text-align: center;
+
+     
+}
+
+.skill-section p{
+    font-family: helvetica, arial, verdana;
+    font-size: 16px;
+    font-weight: 100;
+    line-height: 22px;
+
+    
+}
+
+.line2{
+    width: 80px;
+    border: 2px solid;
+    color: rgb(26, 188,156);
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+.hero li{
+    color: rgb(225, 225,225);
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 100;
+    font-family:helvectica, arial, tahoma, verdana;
+
+}
+
+.icons{
+    display: inline-block;
+    width: 75%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.no-bullet{
+    list-style: none;
+
+
+}
+
+.tid{
+    text-align: center;
+}
+
+
+
+.head-section{
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    margin-top: 40px;
+}
+.head-section p{
+    font-size: 14px;
+    font-family:helvectica, arial, tahoma, verdana;
+    line-height: 20px;
+}
+
+.tid h1{
+    margin-bottom: 10px;
+} 
+
+
+
+.tid{
+    background-color: rgb(249, 249, 249);
+    height: 70%;
+}
+
+.tid p{
+    margin-bottom: 20px;
+}
+
+.line3{
+    width: 20%;
+    border: 2px solid;
+    color: rgb(26, 188, 156);
+    margin: 0 auto;
+    margin-bottom:  20px;
+
+
+}
+
+
+
+footer {
+    display: block;
+    position: static;
+    bottom: 0;
+    background-color: black;
+    color: #fff;
+    padding: 50px 0;
+
+}
+
+footer p {
+    padding: 15px;
+    opacity: 0.8;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+}
+
+.social-icons{
+    display: inline-block;
+    width: 75%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}  
+.line-break{
+    display: block;
+}
+.result{
+    padding: 120px;
+    flex: 90;
+}
+.items{
+    background-color: white;
+    width: 40%;
+    min-height: 20vh;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 2px 2px 5px lightgray;
+    margin-bottom: 20px;
+}
+
+.sub-item{
+    background-color: #1abc9c;
+    color: white;
+    display: flex;
+}
+
+.items:nth-child(odd){
+    transform: translateX(120%);
+}
+ 
+.parent{
+    display: flex;
+}
+
+.vertical-line{
+    border: 2px solid #1abc9c;
+    transform: translateX(-740px);
+    height: 100vh;
+   z-index: 0;
+}
+
+.circle{
+    width: 50px;
+    height: 50px;
+    background-color: #1abc9c;
+    border-radius: 50%;
+}
+
+.first, .third{
+    transform: translateX(-69px);
+}
+
+.second, .fourth{
+    transform: translateX(465px);
+}
